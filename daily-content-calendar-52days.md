@@ -11,11 +11,11 @@
 
 | 天 | 日期 | 品类 | 产品 | URL |
 |---|------|------|------|-----|
-| Day 1 | 06-22 Mon | Matrix剩余 | Corn Planter Row Spacing | /news/corn-planter-row-spacing-guide.html |
+| Day 1 | 06-22 Mon ✅ | Matrix剩余 | Corn Planter Row Spacing | /news/corn-planter-row-spacing-guide.html |
 | Day 2 | 06-23 Tue ✅ | Matrix剩余 | No-Till vs Traditional Seeding | /news/no-till-vs-traditional-seeding.html |
-| Day 3 | 06-24 Wed | Matrix剩余 | Rotary Tiller Blade Guide | /news/rotary-tiller-blade-guide.html |
-| Day 4 | 06-25 Thu | Matrix剩余 | Subsoiling Mistakes Guide | /news/subsoiling-mistakes-guide.html |
-| Day 5 | 06-26 Fri | Matrix剩余 | Corn Sheller Selection Guide | /news/corn-sheller-selection-guide.html |
+| Day 3 | 06-23 Tue ✅ | Matrix剩余 | Rotary Tiller Blade Guide | /news/rotary-tiller-blade-guide.html |
+| Day 4 | 06-24 Wed ✅ | Matrix剩余 | Subsoiling Mistakes Guide | /news/subsoiling-mistakes-guide.html |
+| Day 5 | 06-25 Thu | Matrix剩余 | Corn Sheller Selection Guide | /news/corn-sheller-selection-guide.html |
 | Day 6 | 06-27 Sat | Matrix剩余 | Food Processing Machine Maintenance | /news/food-processing-machine-maintenance.html |
 | Day 7 | 06-28 Sun | Matrix剩余 | Grain Dryer vs Sun Drying | /news/grain-dryer-vs-sun-drying.html |
 | Day 8 | 06-29 Mon | Matrix剩余 | Small Construction Machinery Farm Uses | /news/small-construction-machinery-farm-uses.html |
