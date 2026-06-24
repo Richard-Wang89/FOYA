@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-R30SER4S92"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-R30SER4S92');
+  </script>
+  
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="any">
+  <link rel="apple-touch-icon" href="/favicon-32x32.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FOYA News & Knowledge - Agricultural Machinery Updates</title>
+  <meta name="description" content="Stay updated with FOYA Machinery's latest news, customer success stories, and agricultural machinery knowledge. Silage harvesters, potato harvesters, and more.">
+  <meta name="keywords" content="FOYA news, agricultural machinery news, farm equipment updates, silage harvester news, customer stories">
+
+  <link rel="canonical" href="https://foya.net.cn/news/">
+
+  <meta property="og:title" content="FOYA News & Knowledge - Agricultural Machinery Updates">
+  <meta property="og:description" content="Latest news, customer success stories, and knowledge from FOYA Machinery.">
+  <meta property="og:url" content="https://foya.net.cn/news/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Henan Foya Machinery Co., Ltd">
+  <meta property="og:image" content="https://foya.net.cn/images/41389b_logo.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FOYA News & Knowledge - Agricultural Machinery Updates">
+  <meta name="twitter:description" content="Latest news, customer success stories, and knowledge from FOYA Machinery.">
+  <meta name="twitter:image" content="https://foya.net.cn/images/41389b_logo.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://foya.net.cn/"},
+      {"@type": "ListItem", "position": 2, "name": "News", "item": "https://foya.net.cn/news/"}
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/css/style.css?v=13">
+  <link rel="stylesheet" href="/css/responsive.css?v=49">
+  <link rel="icon" href="/images/41389b_logo.png" type="image/png">
+
+  <style>
+    .news-page {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 30px 20px 50px;
+    }
+    .news-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 28px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0;
+    }
+    .news-tabs a {
+      padding: 10px 24px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-light);
+      text-decoration: none;
+      border-radius: 8px 8px 0 0;
+      transition: all .2s;
+      position: relative;
+    }
+    .news-tabs a.active {
+      color: var(--primary);
+      background: rgba(26,86,50,.06);
+    }
+    .news-tabs a.active::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--primary);
+      border-radius: 2px 2px 0 0;
+    }
+    .news-tabs a:hover {
+      color: var(--primary);
+      background: var(--bg-alt);
+    }
+
+    /* News grid */
+    .news-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 24px;
+    }
+    .news-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: all .3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .news-item:hover {
+      box-shadow: 0 4px 20px rgba(0,0,0,.08);
+      transform: translateY(-3px);
+      border-color: var(--primary);
+    }
+    .news-item .img-wrap {
+      height: 200px;
+      overflow: hidden;
+      background: var(--bg-alt);
+    }
+    .news-item .img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .3s;
+    }
+    .news-item:hover .img-wrap img {
+      transform: scale(1.05);
+    }
+    .news-item .info {
+      padding: 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .news-item .info .date {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+    .news-item .info .badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+    .badge-news { background: rgba(232,160,64,.15); color: #b8860b; }
+    .badge-case { background: rgba(26,86,50,.1); color: var(--primary); }
+    .news-item .info h3 {
+      font-size: 16px;
+      color: var(--text);
+      margin-bottom: 8px;
+      line-height: 1.4;
+      font-weight: 700;
+    }
+    .news-item .info p {
+      font-size: 13px;
+      color: var(--text-light);
+      line-height: 1.6;
+      flex: 1;
+      margin-bottom: 12px;
+    }
+    .news-item .info .read-more {
+      font-size: 13px;
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .news-item .info .read-more:hover {
+      color: var(--primary-light);
+    }
+
+    /* Pagination */
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      margin-top: 40px;
+    }
+    .pagination a, .pagination span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 38px;
+      height: 38px;
+      padding: 0 12px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-light);
+      text-decoration: none;
+      transition: all .2s;
+      background: #fff;
+    }
+    .pagination a:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: rgba(26,86,50,.04);
+    }
+    .pagination a.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .pagination a.disabled, .pagination span.disabled {
+      opacity: .4;
+      cursor: default;
+      pointer-events: none;
+    }
+    .pagination .ellipsis {
+      border: none;
+      background: none;
+      color: var(--text-muted);
+      min-width: 20px;
+      padding: 0;
+      font-size: 14px;
+      pointer-events: none;
+    }
+    .pagination .info {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-left: 12px;
+      font-weight: 400;
+      border: none;
+      background: none;
+    }
+
+    @media (max-width: 768px) {
+      .news-list { grid-template-columns: 1fr; }
+      .news-tabs { gap: 4px; }
+      .news-tabs a { padding: 8px 14px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="top-bar">
+  <span>📞 <a href="tel:+861****3590" style="color:inherit;text-decoration:none">+86 13027503590</a></span>
+  <span>✉️ <a href="mailto:mandy@myfoya.com" style="color:inherit;text-decoration:none">mandy@myfoya.com</a></span>
+  <span><a href="https://wa.me/8613027503590" target="_blank" style="color:inherit;text-decoration:none">💬 WhatsApp</a></span>
+  <span>🌍 Worldwide Shipping</span>
+</div>
+
+<header class="header">
+  <div class="header-inner">
+    <a href="/" class="logo-text">FOYA <span>Machinery</span><small>Henan Foya Machinery Co., Ltd</small></a>
+    <nav class="nav">
+      <a href="/">Home</a>
+      <a href="/about/">About Us</a>
+      <div class="nav-li">
+        <a href="/products/">Products</a>
+      </div>
+      <a class="active" href="/news/">News</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-header">
+  <h1>News & Knowledge</h1>
+  <p>FOYA Machinery updates, customer success stories, and agricultural knowledge</p>
+</section>
+
+<div class="news-page">
+  <div class="news-tabs">
+    <a href="/news/" class="active">📰 All Posts</a>
+  </div>
+
+  <div class="news-list" id="newsList">
+
+    <!-- Page 1: items 1-6 -->
+
+    <!-- Page 1: items 1-6 -->
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/rotary-tiller-blade-guide.html"><img src="/images/20205919211.webp" alt="FOYA rotary tiller blade guide - types sizes and replacement tips" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-24</div>
+        <a href="/news/rotary-tiller-blade-guide.html"><h3>Rotary Tiller Blade Guide — Types, Sizes & When to Replace</h3></a>
+        <p>Complete guide to rotary tiller blades: L-shaped, C-shaped, and straight blade types, size charts, replacement intervals, and expert tips for longer blade life in different soil conditions.</p>
+        <a href="/news/rotary-tiller-blade-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/no-till-vs-traditional-seeding.html"><img src="/images/20205919211.webp" alt="FOYA No-Till Corn Planter - comparing no-till vs traditional seeding cost and yield" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-23</div>
+        <a href="/news/no-till-vs-traditional-seeding.html"><h3>No-Till vs Traditional Seeding — Which Method Is Better for Your Farm in 2026?</h3></a>
+        <p>No-till vs conventional tillage seeding compared: costs per acre, equipment investment, yields from 25 farms across 8 countries, and soil health improvements. Real data to help you decide which method suits your farm.</p>
+        <a href="/news/no-till-vs-traditional-seeding.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/corn-planter-row-spacing-guide.html"><img src="/images/20205919211.webp" alt="FOYA Corn Planter Row Spacing Guide - 30-inch vs 20-inch vs 15-inch rows compared" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-22</div>
+        <a href="/news/corn-planter-row-spacing-guide.html"><h3>Corn Planter Row Spacing Guide — Which Spacing Actually Yields More?</h3></a>
+        <p>Compare 30-inch vs 20-inch vs 15-inch row spacing with real yield data from farms in 8 countries. Equipment compatibility guide, no-till considerations, and cost analysis included.</p>
+        <a href="/news/corn-planter-row-spacing-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/silage-harvest-day-diary.html"><img src="/images/14bbed_20211220212718.webp" alt="FOYA Silage Harvester - a day in the life of a silage harvest crew" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Story</span>
+        <div class="date">2026-06-16</div>
+        <a href="/news/silage-harvest-day-diary.html"><h3>Silage Harvest Day Diary — A Tractor Driver's Field Report</h3></a>
+        <p>Follow a real silage harvest day from 5:30 AM pre-shift inspection to the final load at dusk. Prep notes, weather delays, moisture data, and yield from 38 acres in Hebei. Real numbers from real operators.</p>
+        <a href="/news/silage-harvest-day-diary.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+<article class="news-item">
+      <div class="img-wrap"><a href="/news/rice-reaper-new-vs-old.html"><img src="/images/202059153823.webp" alt="FOYA Rice Reaper - Old vs new model comparison" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-19</div>
+        <a href="/news/rice-reaper-new-vs-old.html"><h3>Tractor Rice Reaper — Old vs New Model, Which Is Better?</h3></a>
+        <p>Old vs new tractor rice reapers compared side-by-side: cutting width, drive type, loss rate, wet field performance, and price. Real farmer feedback from Vietnam, Nigeria, Pakistan, and the Philippines included.</p>
+        <a href="/news/rice-reaper-new-vs-old.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+        <article class="news-item">
+      <div class="img-wrap"><a href="/news/potato-harvester-troubleshooting.html"><img src="/images/202059154339.webp" alt="FOYA Potato Harvester troubleshooting - 5 common field problems fixed" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-18</div>
+        <a href="/news/potato-harvester-troubleshooting.html"><h3>Potato Harvester Troubleshooting — 5 Problems (and How to Fix Them)</h3></a>
+        <p>Real fixes for potato harvester clogs, skin damage, missed potatoes, conveyor jams, and poor soil separation based on field data from 15 Chinese potato farms over two seasons.</p>
+        <a href="/news/potato-harvester-troubleshooting.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <!-- Page 1: items 1-6 -->
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/silage-harvest-day-diary.html"><img src="/images/14bbed_20211220212718.webp" alt="FOYA Silage Harvester - a day in the life of a silage harvest crew" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Story</span>
+        <div class="date">2026-06-16</div>
+        <a href="/news/silage-harvest-day-diary.html"><h3>Silage Harvest Day Diary — A Tractor Driver's Field Report</h3></a>
+        <p>Follow a real silage harvest day from 5:30 AM pre-shift inspection to the final load at dusk. Prep notes, weather delays, moisture data, and yield from 38 acres in Hebei. Real numbers from real operators.</p>
+        <a href="/news/silage-harvest-day-diary.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/straw-baling-vs-chopping-cost.html"><img src="/images/2020910165754.webp" alt="FOYA Straw Crushing Baler - straw baling vs chopping cost comparison" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-15</div>
+        <a href="/news/straw-baling-vs-chopping-cost.html"><h3>Straw Baling vs Chopping Cost — Which One Actually Makes You More Money?</h3></a>
+        <p>Hard numbers comparing straw baling vs chopping and returning to field. Fuel, labor, equipment costs, and profit potential from 15 Chinese farms. The verdict might surprise you.</p>
+        <a href="/news/straw-baling-vs-chopping-cost.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/round-baler-buying-guide.html"><img src="/images/20209216496.webp" alt="FOYA Round Baler - tractor mounted round baler for hay and straw" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-12</div>
+        <a href="/news/round-baler-buying-guide.html"><h3>Round Baler Buying Guide — Avoid These 7 Costly Mistakes</h3></a>
+        <p>Compare fixed vs variable chamber, twine vs net wrap, PTO requirements, and build quality. Farm-tested tips to help you choose the right round baler without overpaying.</p>
+        <a href="/news/round-baler-buying-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/corn-planter-buying-guide.html"><img src="/images/20205919211.webp" alt="FOYA Corn Planter" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-12</div>
+        <a href="/news/corn-planter-buying-guide.html"><h3>4 Row Corn Planter Price — No-Till & Precision Planters Compared</h3></a>
+        <p>Compare 2-row vs 4-row vs 6-row corn planters. No-till vs conventional, row spacing guide, and price ranges from $1,500 to $6,000.</p>
+        <a href="/news/corn-planter-buying-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/potato-harvester-buying-guide.html"><img src="/images/202059154339.webp" alt="FOYA Potato Harvester" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-12</div>
+        <a href="/news/potato-harvester-buying-guide.html"><h3>Potato Harvester Buying Guide — Prices & Types for Small Farms</h3></a>
+        <p>Complete guide to tractor mounted potato harvesters. Compare single row vs multi-row, prices from $2,500 to $12,000, and find the right machine for your farm.</p>
+        <a href="/news/potato-harvester-buying-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/milking-machine-buying-guide.html"><img src="/images/14bbed_202059145647.webp" alt="FOYA Milking Machine" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-12</div>
+        <a href="/news/milking-machine-buying-guide.html"><h3>Milking Machine Price & Types — Portable vs Pipeline vs Parlor Systems</h3></a>
+        <p>Complete guide to milking machines: compare portable, pipeline, and parlor systems. From $500 to $15,000 — find the right system for your dairy farm.</p>
+        <a href="/news/milking-machine-buying-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/feed-pellet-machine-buying-guide.html"><img src="/images/14bbed_202059152358.webp" alt="FOYA Feed Pellet Machine" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-12</div>
+        <a href="/news/feed-pellet-machine-buying-guide.html"><h3>Feed Pellet Machine Price & Buying Guide — Choose the Right One for Your Farm</h3></a>
+        <p>Flat die vs ring die, electric vs diesel — compare feed pellet machine prices from $800 to $8,000. Capacity guide for poultry, pig, and cattle farms.</p>
+        <a href="/news/feed-pellet-machine-buying-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/silage-harvester-buying-guide.html"><img src="/images/20205915283.webp" alt="FOYA Silage Harvester Buying Guide" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-10</div>
+        <a href="/news/silage-harvester-buying-guide.html"><h3>Silage Harvester Buying Guide for Small Farms</h3></a>
+        <p>Complete guide to choosing a tractor mounted silage harvester. Compare specs, prices, and find the right match for your farm size and budget.</p>
+        <a href="/news/silage-harvester-buying-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/silage-baler-operation-guide.html"><img src="/images/14bbed_202059152358.webp" alt="Complete Silage Baler Operation Guide - Step-by-step from field to storage" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-guide">Guide</span>
+        <div class="date">2026-06-09</div>
+        <a href="/news/silage-baler-operation-guide.html"><h3>Complete Silage Baler Operation Guide — From Field to Storage</h3></a>
+        <p>A practical guide covering moisture testing, chopping length, bale density, wrapping layers, and storage tips to help you produce high-quality silage every season.</p>
+        <a href="/news/silage-baler-operation-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/silage-harvester-costa-rica.html"><img src="/images/20221121222214.webp" alt="Silage Harvester Working in Costa Rica" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2022-11-21</div>
+        <a href="/news/silage-harvester-costa-rica.html"><h3>Silage Harvester Working in Costa Rica</h3></a>
+        <p>After drifting on the sea, our silage harvester finally arrived in Costa Rica. The customer assembled it quickly using our detailed instructions and achieved excellent results after running-in.</p>
+        <a href="/news/silage-harvester-costa-rica.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/choose-silage-harvester-guide.html"><img src="/images/2022921205950.webp" alt="How to Choose Tractor Mounted Silage Harvester" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">Guide</span>
+        <div class="date">2022-09-21</div>
+        <a href="/news/choose-silage-harvester-guide.html"><h3>How to Choose Tractor Mounted Silage Harvester</h3></a>
+        <p>Tractor mounted silage harvesters are a common choice for straw, grass and other silage. For tractor owners, they offer low costs and excellent versatility.</p>
+        <a href="/news/choose-silage-harvester-guide.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/silage-baler-south-africa.html"><img src="/images/2022426211552.webp" alt="Silage Baler Wrapper in South Africa" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2022-04-26</div>
+        <a href="/news/silage-baler-south-africa.html"><h3>Silage Baler Wrapper in South Africa</h3></a>
+        <p>A FOYA silage baler wrapper was delivered to a South African farm. The customer praised its efficient baling and wrapping performance for forage preservation.</p>
+        <a href="/news/silage-baler-south-africa.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/pellet-machines-indonesia.html"><img src="/images/20211213194343.webp" alt="Pellet Machines and Straw Choppers to Indonesia" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2021-12-13</div>
+        <a href="/news/pellet-machines-indonesia.html"><h3>Pellet Machines and Straw Choppers to Indonesia</h3></a>
+        <p>A shipment of FOYA feed pellet machines and straw choppers was successfully delivered to Indonesia, supporting local animal feed production.</p>
+        <a href="/news/pellet-machines-indonesia.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/foya-machines-canada.html"><img src="/images/202192421136.webp" alt="FOYA Farm Machines in Canada" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2021-09-24</div>
+        <a href="/news/foya-machines-canada.html"><h3>FOYA Farm Machines in Canada</h3></a>
+        <p>FOYA farm machinery has reached Canadian farms, providing reliable solutions for local agricultural operations in challenging climates.</p>
+        <a href="/news/foya-machines-canada.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/round-baler-netherlands.html"><img src="/images/2021118135923.webp" alt="Round Baler Exported to Netherlands" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2021-01-18</div>
+        <a href="/news/round-baler-netherlands.html"><h3>Round Baler Exported to Netherlands</h3></a>
+        <p>Our round baler was exported to the Netherlands, where it is used for efficient hay and straw baling on European farms.</p>
+        <a href="/news/round-baler-netherlands.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <!-- Page 2: items 7-12 -->
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/garlic-harvester-america.html"><img src="/images/2020526164120.webp" alt="Garlic Harvester in America" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2020-09-01</div>
+        <a href="/news/garlic-harvester-america.html"><h3>Garlic Harvester in America</h3></a>
+        <p>A FOYA garlic harvester is now working on American farms, helping growers harvest garlic efficiently with minimal crop damage.</p>
+        <a href="/news/garlic-harvester-america.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/silage-harvester-south-africa.html"><img src="/images/202058141856.webp" alt="Silage Harvester in South Africa" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2020-05-08</div>
+        <a href="/news/silage-harvester-south-africa.html"><h3>Silage Harvester in South Africa</h3></a>
+        <p>Mr. Hano owns three farms with hundreds of cows and sheep. He uses our silage harvester to harvest alfalfa, corn silage and barley with a 1.8m working width.</p>
+        <a href="/news/silage-harvester-south-africa.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/pasture-seeder-ecuador.html"><img src="/images/202058141529.webp" alt="Pasture Seeder in Ecuador" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2020-05-01</div>
+        <a href="/news/pasture-seeder-ecuador.html"><h3>Pasture Seeder in Ecuador</h3></a>
+        <p>A FOYA pasture seeder was delivered to Ecuador, helping local farmers improve pasture establishment and grazing management.</p>
+        <a href="/news/pasture-seeder-ecuador.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/corn-planter-colombia.html"><img src="/images/20205814925.webp" alt="4 Rows Corn Planter in Colombia" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-news">News</span>
+        <div class="date">2020-04-10</div>
+        <a href="/news/corn-planter-colombia.html"><h3>4 Rows Corn Planter in Colombia</h3></a>
+        <p>A 4-row corn planter was shipped to Colombia, providing precise seeding and reliable performance for local corn growers.</p>
+        <a href="/news/corn-planter-colombia.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/garlic-farming-machines.html"><img src="/images/20209315148.webp" alt="What Machines Are Needed For Garlic Farming" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-case">Knowledge</span>
+        <div class="date">2020-09-03</div>
+        <a href="/news/garlic-farming-machines.html"><h3>What Machines Are Needed For Garlic Farming?</h3></a>
+        <p>Garlic farming requires specialized machinery from planting to harvest. Learn about garlic planters, harvesters, and processing equipment for efficient garlic production.</p>
+        <a href="/news/garlic-farming-machines.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <article class="news-item">
+      <div class="img-wrap"><a href="/news/corn-emergence-issues.html"><img src="/images/20205919261.webp" alt="Why Does Not Corn Emerge After Sowing By Cone Planter" loading="lazy"></a></div>
+      <div class="info">
+        <span class="badge badge-case">Knowledge</span>
+        <div class="date">2019-06-23</div>
+        <a href="/news/corn-emergence-issues.html"><h3>Why Does Not Corn Emerge After Sowing By Cone Planter?</h3></a>
+        <p>Poor corn emergence after cone planter sowing can be caused by several factors. Understand common causes and solutions to ensure successful germination and crop establishment.</p>
+        <a href="/news/corn-emergence-issues.html" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination" id="pagination"></div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="/">Home</a>
+      <a href="/about/">About Us</a>
+      <a href="/products/">Products</a>
+      <a href="/news/">News</a>
+      <a href="/contact/">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Product Categories</h4>
+      <a href="/products/silage-harvester.html">Silage Harvester</a>
+      <a href="/products/rice-reaper.html">Rice Reaper</a>
+      <a href="/products/potato-harvester.html">Potato Harvester</a>
+      <a href="/products/corn-planter.html">Corn Planter</a>
+      <a href="/products/feed-pellet-machine.html">Feed Pellet Machine</a>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact Us</h4>
+      <p class="contact-item"><span class="footer-icon">📞</span> <a href="tel:+861****3590">+86 13027503590</a></p>
+      <p class="contact-item"><span class="footer-icon">✉️</span> <a href="mailto:mandy@myfoya.com">mandy@myfoya.com</a></p>
+      <p class="contact-item"><span class="footer-icon">🌐</span> <a href="https://foya.net.cn" target="_blank">www.foya.net.cn</a></p>
+      <p class="contact-item"><span class="footer-icon"><img src="/images/41389b_whatsapp.webp" alt="WA" class="wa-icon"></span> <a href="https://wa.me/8613027503590" target="_blank">WhatsApp</a></p>
+      <p class="contact-item"><span class="footer-icon">📘</span> <a href="https://www.facebook.com/FoyaMachinery" target="_blank" rel="noopener noreferrer">Facebook</a></p>
+      <p class="contact-item"><span class="footer-icon">▶️</span> <a href="https://www.youtube.com/@FoyaMachinery" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Henan Foya Machinery Co., Ltd. All rights reserved.</p>
+    <p class="footer-links">
+      <a href="/sitemap.xml">Sitemap</a>
+      <span class="sep">|</span>
+      <a href="/privacy.html">Privacy Policy</a>
+      <span class="sep">|</span>
+      <a href="/terms.html">Terms of Service</a>
+      <span class="sep">|</span>
+      <a href="/cookie-policy.html">Cookie Policy</a>
+    </p>
+  </div>
+</footer>
+
+<!-- Pagination Script -->
+<script>
+(function(){
+  const PER_PAGE = 6;
+  const list = document.getElementById('newsList');
+  const pagination = document.getElementById('pagination');
+  const items = Array.from(list.querySelectorAll('.news-item'));
+  const totalPages = Math.ceil(items.length / PER_PAGE);
+  let currentPage = 1;
+
+  function showPage(page) {
+    currentPage = page;
+    items.forEach((item, i) => {
+      item.style.display = (i >= (page-1)*PER_PAGE && i < page*PER_PAGE) ? '' : 'none';
+    });
+    renderPagination();
+  }
+
+  function renderPagination() {
+    let html = '';
+    // Prev
+    html += currentPage === 1
+      ? '<span class="disabled">‹ Prev</span>'
+      : '<a href="javascript:;" onclick="window._newsPage('+(currentPage-1)+')">‹ Prev</a>';
+
+    // Smart page numbers: show first, last, current +/- 1 or 2, with ellipsis
+    const isMobile = window.innerWidth < 480;
+    const range = isMobile ? 1 : 2; // show 1 neighbor on mobile, 2 on desktop
+
+    for (let i = 1; i <= totalPages; i++) {
+      if (i === 1 || i === totalPages || (i >= currentPage - range && i <= currentPage + range)) {
+        html += i === currentPage
+          ? `<span class="active">${i}</span>`
+          : `<a href="javascript:;" onclick="window._newsPage(${i})">${i}</a>`;
+      } else if (
+        (i === currentPage - range - 1 && i > 1) ||
+        (i === currentPage + range + 1 && i < totalPages)
+      ) {
+        html += '<span class="ellipsis">…</span>';
+      }
+    }
+
+    // Next
+    html += currentPage === totalPages
+      ? '<span class="disabled">Next ›</span>'
+      : '<a href="javascript:;" onclick="window._newsPage('+(currentPage+1)+')">Next ›</a>';
+
+    html += `<span class="info">${currentPage}/${totalPages}</span>`;
+
+    pagination.innerHTML = html;
+  }
+
+  // Expose function globally
+  window._newsPage = showPage;
+
+  // Init
+  showPage(1);
+})();
+</script>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/8613027503590" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+  <span class="wa-tooltip">Chat on WhatsApp</span>
+</a>
+
+</body>
+</html>
