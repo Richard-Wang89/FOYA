@@ -205,3 +205,12 @@ li{list-style:none}
   .whatsapp-float{bottom:16px;right:16px;width:54px;height:54px}
   .whatsapp-float svg{width:28px;height:28px}
 }
+
+/* Tables */
+.table-responsive{overflow-x:auto;margin:1.5rem 0}
+.table-responsive table{width:100%;border-collapse:collapse;font-size:0.95rem;line-height:1.5}
+.table-responsive th,.table-responsive td{padding:12px 14px;text-align:left;border:1px solid var(--border)}
+.table-responsive th{background:var(--primary);color:#fff;font-weight:600}
+.table-responsive tr:nth-child(even){background:var(--bg-alt)}
+.table-responsive tr:hover{background:#eaf5ee}
+.table-responsive td{background:var(--bg)}

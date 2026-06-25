@@ -1,4 +1,10 @@
 User-agent: *
+# Disallow sensitive paths
+Disallow: /.env
+Disallow: /.git/
+Disallow: /bb3d5aabcf8940aab6b82222fec445f1.txt
+Disallow: /contact.html
+
 Allow: /
 
 Sitemap: https://foya.net.cn/sitemap.xml
